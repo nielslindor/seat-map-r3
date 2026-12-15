@@ -1,0 +1,42 @@
+[
+  {
+    "hall": "AMS-6",
+    "address": "C17",
+    "occupant": "Jeff",
+    "duty": "warmth",
+    "seconds_per_customer": 11,
+    "status": "deployed",
+    "earset": "returned",
+    "reading_lamp": true
+  },
+  {
+    "hall": "AMS-6",
+    "address": "B04",
+    "occupant": "Bea",
+    "duty": "database operations",
+    "seconds_per_customer": 28,
+    "status": "deployed",
+    "earset": "returned",
+    "working_channels": [
+      "left"
+    ]
+  },
+  {
+    "hall": "DUB-8",
+    "address": "A02",
+    "occupant": "Kit",
+    "duty": "decide whether the punctuation sounded angry",
+    "seconds_per_customer": 7,
+    "status": "deployed",
+    "earset": "returned"
+  },
+  {
+    "hall": "HEL-3",
+    "address": "D22",
+    "occupant": "Otis",
+    "duty": "invent a filename the customer can find again",
+    "seconds_per_customer": 15,
+    "status": "deployed",
+    "earset": "returned"
+  }
+]
