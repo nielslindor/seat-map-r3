@@ -22,6 +22,23 @@ python3 -m unittest -v
 The Python reader is offline. The Terraform file describes the same
 map using locals and outputs only. It has no provider or resources.
 
+### Manual returns / Amsterdam
+
+[Two corrections to the customer report](incidents.md)
+
+The pink copies have been removed from the current register. Each has a
+different word printed at the bottom. Find the right one in
+[the carbon-copy archive](https://github.com/nielslindor/seat-map-r3/tree/carbon-copy/returns) and carry it back to
+[Westferry](https://westferry.nielslinden.chatgpt.site/). Use the hall and address on the copy.
+
+<details>
+<summary>The binder won’t open</summary>
+
+[Jeff’s copy · AMS-6 / C17](https://github.com/nielslindor/seat-map-r3/blob/carbon-copy/returns/C17.md)  
+[Bea’s copy · AMS-6 / B04](https://github.com/nielslindor/seat-map-r3/blob/carbon-copy/returns/B04.md)
+
+</details>
+
 
 ---
 
